@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sai Ram Mobile | Premium Smartphones, Accessories & Repair</title>
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Outfit for clean, modern brand typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for UI Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #0f172a;
+            --accent: #2563eb;
+            --accent-hover: #1d4ed8;
+            --bg-light: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #64748b;
+            --border-color: #e2e8f0;
+            --whatsapp: #25D366;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* ================= HEADER & BRANDING ================= */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Clean Typographic Logo without any 'S' icon */
+        .brand-logo {
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .brand-name {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.75rem;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            color: var(--primary);
+            line-height: 1.1;
+            text-transform: uppercase;
+        }
+
+        .brand-name span {
+            color: var(--accent);
+        }
+
+        .brand-tagline {
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            margin-top: 2px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        .btn-contact-nav {
+            background: var(--primary);
+            color: #fff !important;
+            padding: 0.6rem 1.25rem;
+            border-radius: 8px;
+            transition: background 0.3s;
+        }
+
+        .btn-contact-nav:hover {
+            background: var(--accent);
+        }
+
+        /* ================= HERO SECTION ================= */
+        .hero {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #ffffff;
+            padding: 5rem 5%;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(37, 99, 235, 0.2);
+            border: 1px solid rgba(59, 130, 246, 0.4);
+            color: #93c5fd;
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1.25rem;
+        }
+
+        .hero h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 3.2rem;
+            line-height: 1.15;
+            margin-bottom: 1.25rem;
+            font-weight: 800;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            max-width: 540px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: #fff;
+            padding: 0.9rem 1.8rem;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 0.9rem 1.8rem;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .stat-item h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.8rem;
+            color: #60a5fa;
+        }
+
+        .stat-item p {
+            font-size: 0.85rem;
+            color: #94a3b8;
+            margin: 0;
+        }
+
+        .hero-visual {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .hero-visual img {
+            max-width: 100%;
+            height: 360px;
+            object-fit: contain;
+            filter: drop-shadow(0 20px 30px rgba(0,0,0,0.5));
+        }
+
+        /* ================= OFFICIAL BRAND LOGOS SECTION ================= */
+        .brands-section {
+            padding: 3.5rem 5%;
+            background: #ffffff;
+            border-bottom: 1px solid var(--border-color);
+            text-align: center;
+        }
+
+        .section-subtitle {
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+
+        .brands-grid {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .brand-card {
+            background: var(--bg-light);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 1.2rem 2rem;
+            min-width: 150px;
+            height: 75px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .brand-card:hover, .brand-card.active {
+            border-color: var(--accent);
+            background: #eff6ff;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(37, 99, 235, 0.08);
+        }
+
+        .brand-card svg {
+            height: 28px;
+            width: auto;
+            fill: #0f172a;
+        }
+
+        /* ================= SMARTPHONE CATALOG ================= */
+        .catalog-section {
+            padding: 5rem 5%;
+        }
+
+        .catalog-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .catalog-header h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.2rem;
+            color: var(--primary);
+        }
+
+        .search-box {
+            position: relative;
+            width: 100%;
+            max-width: 340px;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 0.8rem 1rem 0.8rem 2.8rem;
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            font-size: 0.95rem;
+            outline: none;
+            background: #fff;
+        }
+
+        .search-box input:focus {
+            border-color: var(--accent);
+        }
+
+        .search-box i {
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-muted);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.07);
+            border-color: #cbd5e1;
+        }
+
+        .product-brand-badge {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .product-brand-logo svg {
+            height: 18px;
+            width: auto;
+            fill: #334155;
+        }
+
+        .stock-tag {
+            font-size: 0.75rem;
+            font-weight: 700;
+            background: #dcfce7;
+            color: #166534;
+            padding: 0.25rem 0.6rem;
+            border-radius: 6px;
+        }
+
+        .product-img-wrap {
+            height: 210px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.25rem;
+            padding: 0.5rem;
+        }
+
+        .product-img-wrap img {
+            max-height: 100%;
+            max-width: 100%;
+            object-fit: contain;
+        }
+
+        .product-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 0.4rem;
+            color: var(--primary);
+        }
+
+        .product-specs {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 1.25rem;
+        }
+
+        .product-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .price {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .price span {
+            display: block;
+            font-size: 0.75rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .btn-inquire {
+            background: var(--whatsapp);
+            color: #fff;
+            border: none;
+            padding: 0.65rem 1rem;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+
+        .btn-inquire:hover {
+            opacity: 0.9;
+        }
+
+        /* ================= SERVICES SECTION ================= */
+        .services-section {
+            background: #ffffff;
+            padding: 5rem 5%;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-box {
+            background: var(--bg-light);
+            padding: 2rem;
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+        }
+
+        .service-icon {
+            width: 50px;
+            height: 50px;
+            background: #dbeafe;
+            color: var(--accent);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .service-box h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.25rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .service-box p {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+        }
+
+        /* ================= FOOTER ================= */
+        footer {
+            background: var(--primary);
+            color: #cbd5e1;
+            padding: 4rem 5% 2rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-brand {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: #ffffff;
+            text-transform: uppercase;
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-brand span {
+            color: #60a5fa;
+        }
+
+        .footer-col h4 {
+            color: #ffffff;
+            font-size: 1.05rem;
+            margin-bottom: 1rem;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 0.6rem;
+            font-size: 0.9rem;
+        }
+
+        .footer-col ul li a {
+            color: #cbd5e1;
+            text-decoration: none;
+        }
+
+        .footer-col ul li a:hover {
+            color: #ffffff;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 900px) {
+            .hero {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .hero p {
+                margin: 0 auto 2rem;
+            }
+            .hero-buttons {
+                justify-content: center;
+            }
+            nav ul {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER (No 'S' Logo Icon, Pure Clean Typography for Sai Ram Mobile) -->
+    <header>
+        <a href="#" class="brand-logo">
+            <div class="brand-name">SAI RAM <span>MOBILE</span></div>
+            <div class="brand-tagline">Authorized Multi-Brand Store</div>
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="#brands">Brands</a></li>
+                <li><a href="#catalog">Smartphones</a></li>
+                <li><a href="#services">Repair & EMI</a></li>
+                <li><a href="#contact" class="btn-contact-nav">Visit Store</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div>
+            <div class="hero-badge">100% Genuine Products & Official Brand Warranty</div>
+            <h1>Upgrade to the Latest Flagship Smartphones</h1>
+            <p>Welcome to <strong>Sai Ram Mobile</strong>. Explore the newest 5G smartphones, original accessories, zero-down-payment EMI options, and expert express mobile repair services under one roof.</p>
+            
+            <div class="hero-buttons">
+                <a href="#catalog" class="btn-primary"><i class="fas fa-mobile-alt"></i> Explore Smartphones</a>
+                <a href="#services" class="btn-secondary">Check EMI & Exchange</a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <h3>0%</h3>
+                    <p>Down Payment EMI</p>
+                </div>
+                <div class="stat-item">
+                    <h3>100%</h3>
+                    <p>Original Seal-Packed</p>
+                </div>
+                <div class="stat-item">
+                    <h3>Best</h3>
+                    <p>Old Phone Exchange</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <img src="https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=700&q=80" alt="Flagship Smartphones at Sai Ram Mobile">
+        </div>
+    </section>
+
+    <!-- AUTHENTIC BRAND LOGOS SECTION -->
+    <section class="brands-section" id="brands">
+        <div class="section-subtitle">Official Partners</div>
+        <h2>Shop By Authorized Brand</h2>
+
+        <div class="brands-grid" id="brandFilterContainer">
+            <!-- All Brands Button -->
+            <div class="brand-card active" onclick="filterByBrand('all', this)">
+                <strong style="font-family: 'Outfit', sans-serif; font-size: 1.1rem;">ALL BRANDS</strong>
+            </div>
+
+            <!-- Official Apple SVG Logo -->
+            <div class="brand-card" onclick="filterByBrand('Apple', this)" title="Apple">
+                <svg viewBox="0 0 384 512">
+                    <path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/>
+                </svg>
+            </div>
+
+            <!-- Official Samsung Wordmark SVG -->
+            <div class="brand-card" onclick="filterByBrand('Samsung', this)" title="Samsung">
+                <svg viewBox="0 0 240 40">
+                    <text x="50%" y="28" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="28" letter-spacing="3" fill="#1428A0">SAMSUNG</text>
+                </svg>
+            </div>
+
+            <!-- Official OnePlus Vector Logo -->
+            <div class="brand-card" onclick="filterByBrand('OnePlus', this)" title="OnePlus">
+                <svg viewBox="0 0 200 45">
+                    <rect x="5" y="7" width="30" height="30" fill="none" stroke="#F50514" stroke-width="3.5"/>
+                    <text x="20" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="18" fill="#F50514">1</text>
+                    <text x="33" y="15" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="#F50514">+</text>
+                    <text x="115" y="29" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="22" letter-spacing="1" fill="#0f172a">ONEPLUS</text>
+                </svg>
+            </div>
+
+            <!-- Official Vivo Wordmark SVG -->
+            <div class="brand-card" onclick="filterByBrand('Vivo', this)" title="Vivo">
+                <svg viewBox="0 0 140 40">
+                    <text x="50%" y="29" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-weight="800" font-size="30" letter-spacing="2" fill="#415FFF">vivo</text>
+                </svg>
+            </div>
+
+            <!-- Official Oppo Wordmark SVG -->
+            <div class="brand-card" onclick="filterByBrand('Oppo', this)" title="Oppo">
+                <svg viewBox="0 0 140 40">
+                    <text x="50%" y="28" text-anchor="middle" font-family="Verdana, sans-serif" font-weight="700" font-size="28" letter-spacing="2" fill="#006633">oppo</text>
+                </svg>
+            </div>
+
+            <!-- Official Xiaomi Logo SVG -->
+            <div class="brand-card" onclick="filterByBrand('Xiaomi', this)" title="Xiaomi">
+                <svg viewBox="0 0 180 45">
+                    <rect x="10" y="5" width="35" height="35" rx="10" fill="#FF6900"/>
+                    <text x="27.5" y="29" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="18" fill="#ffffff">mi</text>
+                    <text x="112" y="29" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1" fill="#0f172a">Xiaomi</text>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- SMARTPHONE CATALOG SECTION -->
+    <section class="catalog-section" id="catalog">
+        <div class="catalog-header">
+            <div>
+                <div class="section-subtitle">Latest Collection</div>
+                <h2>Featured Smartphones</h2>
+            </div>
+
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search model (e.g., iPhone 16, S24 Ultra)..." onkeyup="searchProducts()">
+            </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+            <!-- Products will be dynamically rendered via JavaScript -->
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services-section" id="services">
+        <div style="text-align: center; max-width: 650px; margin: 0 auto;">
+            <div class="section-subtitle">Why Choose Sai Ram Mobile</div>
+            <h2 style="font-family: 'Outfit', sans-serif; font-size: 2.2rem;">Complete Mobile Solutions</h2>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-box">
+                <div class="service-icon"><i class="fas fa-credit-card"></i></div>
+                <h3>Easy Finance & 0% EMI</h3>
+                <p>Instant paperless approval with Bajaj Finserv, HDFC, SBI, ICICI, and IDFC First Bank cards with zero down payment options.</p>
+            </div>
+
+            <div class="service-box">
+                <div class="service-icon"><i class="fas fa-sync-alt"></i></div>
+                <h3>Instant Exchange Bonus</h3>
+                <p>Get the highest resale value for your old smartphone plus an additional exchange bonus on flagship upgrades.</p>
+            </div>
+
+            <div class="service-box">
+                <div class="service-icon"><i class="fas fa-tools"></i></div>
+                <h3>Express Hardware Repair</h3>
+                <p>Same-day original display replacement, battery service, and chip-level motherboard repairs by certified technicians.</p>
+            </div>
+
+            <div class="service-box">
+                <div class="service-icon"><i class="fas fa-headphones-alt"></i></div>
+                <h3>Genuine Accessories</h3>
+                <p>Original fast chargers, MagSafe covers, tempered glass, smartwatches, and TWS earbuds from top brands.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="footer-brand">SAI RAM <span>MOBILE</span></div>
+                <p style="font-size: 0.9rem; line-height: 1.7;">Your trusted destination for 100% genuine smartphones, tablets, smartwatches, and reliable mobile repair services.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Authorized Brands</h4>
+                <ul>
+                    <li><a href="#catalog">Apple iPhone</a></li>
+                    <li><a href="#catalog">Samsung Galaxy</a></li>
+                    <li><a href="#catalog">OnePlus 5G</a></li>
+                    <li><a href="#catalog">Vivo & Oppo</a></li>
+                    <li><a href="#catalog">Xiaomi & Redmi</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Store Timing & Contact</h4>
+                <ul>
+                    <li><i class="fas fa-clock" style="margin-right: 8px; color: #60a5fa;"></i> Mon - Sun: 10:00 AM – 9:30 PM</li>
+                    <li><i class="fas fa-phone-alt" style="margin-right: 8px; color: #60a5fa;"></i> +91 98765 43210</li>
+                    <li><i class="fas fa-map-marker-alt" style="margin-right: 8px; color: #60a5fa;"></i> Main Market Road, Sai Ram Mobile</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            &copy; 2026 Sai Ram Mobile. All Rights Reserved. All brand logos belong to their respective owners.
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT FOR PRODUCT DATA, FILTERING, SEARCH & WHATSAPP ORDER -->
+    <script>
+        // Authentic SVG Logos for Product Cards
+        const brandLogos = {
+            Apple: `<svg viewBox="0 0 384 512"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>`,
+            Samsung: `<svg viewBox="0 0 130 24"><text x="0" y="18" font-family="Arial, sans-serif" font-weight="900" font-size="18" letter-spacing="1.5" fill="#1428A0">SAMSUNG</text></svg>`,
+            OnePlus: `<svg viewBox="0 0 130 24"><text x="0" y="18" font-family="Arial, sans-serif" font-weight="800" font-size="18" fill="#F50514">ONEPLUS</text></svg>`,
+            Vivo: `<svg viewBox="0 0 90 24"><text x="0" y="19" font-family="Trebuchet MS, sans-serif" font-weight="800" font-size="22" fill="#415FFF">vivo</text></svg>`,
+            Oppo: `<svg viewBox="0 0 90 24"><text x="0" y="18" font-family="Verdana, sans-serif" font-weight="700" font-size="20" fill="#006633">oppo</text></svg>`,
+            Xiaomi: `<svg viewBox="0 0 110 24"><text x="0" y="18" font-family="Arial, sans-serif" font-weight="800" font-size="18" fill="#FF6900">Xiaomi</text></svg>`
+        };
+
+        // Smartphone Catalog Data
+        const smartphones = [
+            {
+                id: 1,
+                brand: "Apple",
+                name: "iPhone 16 Pro Max",
+                specs: "256GB • Desert Titanium • A18 Pro Chip",
+                price: "₹1,44,900",
+                emi: "EMI starts ₹6,037/mo",
+                image: "https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=500&q=80"
+            },
+            {
+                id: 2,
+                brand: "Samsung",
+                name: "Galaxy S24 Ultra 5G",
+                specs: "12GB RAM • 256GB • Titanium Gray • S-Pen",
+                price: "₹1,29,999",
+                emi: "EMI starts ₹5,416/mo",
+                image: "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?auto=format&fit=crop&w=500&q=80"
+            },
+            {
+                id: 3,
+                brand: "OnePlus",
+                name: "OnePlus 13 5G",
+                specs: "16GB RAM • 512GB • Hasselblad Camera",
+                price: "₹69,999",
+                emi: "EMI starts ₹2,916/mo",
+                image: "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=500&q=80"
+            },
+            {
+                id: 4,
+                brand: "Vivo",
+                name: "Vivo X200 Pro 5G",
+                specs: "16GB RAM • 512GB • ZEISS 200MP Telephoto",
+                price: "₹
